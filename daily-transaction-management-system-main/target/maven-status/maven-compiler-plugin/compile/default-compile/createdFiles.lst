@@ -1,0 +1,13 @@
+com\bizjournal\controller\JournalServlet.class
+com\bizjournal\controller\LoginServlet.class
+com\bizjournal\model\User.class
+com\bizjournal\model\Transaction.class
+com\bizjournal\model\CreditSale.class
+com\bizjournal\dao\UserDAO.class
+com\bizjournal\util\DBConnection.class
+com\bizjournal\controller\RegisterServlet.class
+com\bizjournal\controller\LogoutServlet.class
+com\bizjournal\dao\CreditDAO.class
+com\bizjournal\dao\TransactionDAO.class
+com\bizjournal\controller\CreditServlet.class
+com\bizjournal\controller\ReportServlet.class

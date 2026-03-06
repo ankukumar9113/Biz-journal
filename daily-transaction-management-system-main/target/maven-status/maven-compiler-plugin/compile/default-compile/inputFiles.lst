@@ -1,0 +1,13 @@
+C:\BizJournal\src\main\java\com\bizjournal\controller\CreditServlet.java
+C:\BizJournal\src\main\java\com\bizjournal\controller\JournalServlet.java
+C:\BizJournal\src\main\java\com\bizjournal\controller\LoginServlet.java
+C:\BizJournal\src\main\java\com\bizjournal\controller\LogoutServlet.java
+C:\BizJournal\src\main\java\com\bizjournal\controller\RegisterServlet.java
+C:\BizJournal\src\main\java\com\bizjournal\controller\ReportServlet.java
+C:\BizJournal\src\main\java\com\bizjournal\dao\CreditDAO.java
+C:\BizJournal\src\main\java\com\bizjournal\dao\TransactionDAO.java
+C:\BizJournal\src\main\java\com\bizjournal\dao\UserDAO.java
+C:\BizJournal\src\main\java\com\bizjournal\model\CreditSale.java
+C:\BizJournal\src\main\java\com\bizjournal\model\Transaction.java
+C:\BizJournal\src\main\java\com\bizjournal\model\User.java
+C:\BizJournal\src\main\java\com\bizjournal\util\DBConnection.java
